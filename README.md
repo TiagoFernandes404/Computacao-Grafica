@@ -1,4 +1,4 @@
-# 🌍 Motor 3D — Computação Gráfica 2024/25
+#  Motor 3D — Computação Gráfica 2024/25
 
 > Trabalho prático de **Computação Gráfica** · LCC · Universidade do Minho · 2024/25
 
@@ -6,7 +6,7 @@ Motor gráfico 3D desenvolvido em C++ com OpenGL, capaz de renderizar cenas 3D c
 
 ---
 
-## 🏗️ Arquitetura
+##  Arquitetura
 
 O projeto é composto por dois executáveis independentes:
 
@@ -23,7 +23,7 @@ O projeto é composto por dois executáveis independentes:
 
 ---
 
-## 📁 Estrutura
+##  Estrutura
 
 ```
 computacao-grafica/
@@ -45,7 +45,7 @@ computacao-grafica/
 
 ---
 
-## ⚙️ Como Compilar e Executar
+##  Como Compilar e Executar
 
 **Pré-requisitos:** CMake ≥ 3.5, OpenGL, GLUT, GLEW, DevIL
 
@@ -73,7 +73,7 @@ make
 
 ---
 
-## ✅ Funcionalidades
+##  Funcionalidades
 
 - Renderização de primitivas 3D geradas proceduralmente
 - Carregamento de cenas via XML com grupos hierárquicos
@@ -87,7 +87,7 @@ make
 
 ---
 
-## 🎓 Contexto
+##  Contexto
 
 | | |
 |---|---|
