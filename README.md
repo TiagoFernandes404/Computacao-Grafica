@@ -86,6 +86,10 @@ make
 - Sistema solar animado com órbitas e texturas dos planetas
 
 ---
+##  Autores
+
+- [Tiago Fernandes](https://github.com/TiagoFernandes404)
+- [Tomás Meireles](https://github.com/tomasmeireles22)
 
 ##  Contexto
 
