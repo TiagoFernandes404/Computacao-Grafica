@@ -1,0 +1,232 @@
+<world>
+    <window width="512" height="512"/>
+    <camera>
+      <position x="60" y="40" z="60"/>
+      <lookAt   x="0"  y="0"  z="0"/>
+      <up       x="0"  y="1"  z="0"/>
+      <projection fov="60" near="1" far="1000"/>
+    </camera>
+  
+    <group>
+      <!-- Sol (fixo, só escala) -->
+      <group>
+        <transform>
+          <scale x="6.0" y="6.0" z="6.0"/>
+        </transform>
+        <models vbo="true">
+          <model file="sphere.3d"/>
+        </models>
+      </group>
+  
+      <!-- Mercúrio: órbita de 10s -->
+      <group>
+        <transform>
+          <rotate time="10" x="0" y="1" z="0"/>
+        </transform>
+        <group>
+          <transform>
+            <translate x="5.196" y="0" z="3.0"/>
+            <scale    x="0.75"  y="0.75" z="0.75"/>
+          </transform>
+          <models vbo="true">
+            <model file="sphere.3d"/>
+          </models>
+        </group>
+      </group>
+  
+      <!-- Vênus: órbita de 20s -->
+      <group>
+        <transform>
+          <rotate time="20" x="0" y="1" z="0"/>
+        </transform>
+        <group>
+          <transform>
+            <translate x="7.778" y="0" z="7.778"/>
+            <scale    x="1.95"  y="1.95" z="1.95"/>
+          </transform>
+          <models vbo="true">
+            <model file="sphere.3d"/>
+          </models>
+        </group>
+      </group>
+  
+      <!-- Terra e Lua: órbita da Terra em 30s -->
+      <group>
+        <transform>
+          <rotate time="30" x="0" y="1" z="0"/>
+        </transform>
+        <group>
+          <transform>
+            <translate x="0"   y="0" z="18.0"/>
+            <scale    x="1.91" y="1.91" z="1.91"/>
+          </transform>
+          <models vbo="true">
+            <model file="sphere.3d"/>
+          </models>
+  
+          <!-- Lua: órbita de 5s -->
+          <group>
+            <transform>
+              <rotate time="5" x="0" y="1" z="0"/>
+            </transform>
+            <group>
+              <transform>
+                <translate x="1.299" y="0" z="-0.75"/>
+                <scale    x="0.225" y="0.225" z="0.225"/>
+              </transform>
+              <models vbo="true">
+                <model file="sphere.3d"/>
+              </models>
+            </group>
+          </group>
+        </group>
+      </group>
+  
+      <!-- Marte e Luas: órbita de 40s -->
+      <group>
+        <transform>
+          <rotate time="40" x="0" y="1" z="0"/>
+        </transform>
+        <group>
+          <transform>
+            <translate x="-14.142" y="0" z="14.142"/>
+            <scale    x="1.02"    y="1.02" z="1.02"/>
+          </transform>
+          <models vbo="true">
+            <model file="sphere.3d"/>
+          </models>
+  
+          <!-- Fobos: órbita de 3s -->
+          <group>
+            <transform>
+              <rotate time="3" x="0" y="1" z="0"/>
+            </transform>
+            <group>
+              <transform>
+                <translate x="0.689" y="0" z="0.476"/>
+                <scale    x="0.15"  y="0.15" z="0.15"/>
+              </transform>
+              <models vbo="true">
+                <model file="sphere.3d"/>
+              </models>
+            </group>
+          </group>
+  
+          <!-- Deimos: órbita de 4s -->
+          <group>
+            <transform>
+              <rotate time="4" x="0" y="1" z="0"/>
+            </transform>
+            <group>
+              <transform>
+                <translate x="0.232" y="0" z="-0.861"/>
+                <scale    x="0.15"  y="0.15" z="0.15"/>
+              </transform>
+              <models vbo="true">
+                <model file="sphere.3d"/>
+              </models>
+            </group>
+          </group>
+  
+        </group>
+      </group>
+  
+      <!-- Júpiter e Luas: órbita de 60s -->
+      <group>
+        <transform>
+          <rotate time="60" x="0" y="1" z="0"/>
+        </transform>
+        <group>
+          <transform>
+            <translate x="-26.0" y="0" z="0"/>
+            <scale    x="3.63"   y="3.63" z="3.63"/>
+          </transform>
+          <models vbo="true">
+            <model file="sphere.3d"/>
+          </models>
+  
+          <!-- Uma lua de Júpiter: órbita de 8s -->
+          <group>
+            <transform>
+              <rotate time="8" x="0" y="1" z="0"/>
+              <translate x="1.2" y="0" z="0"/>
+              <scale    x="0.15" y="0.15" z="0.15"/>
+            </transform>
+            <models vbo="true">
+              <model file="sphere.3d"/>
+            </models>
+          </group>
+        </group>
+      </group>
+  
+      <!-- Saturno: órbita de 80s -->
+      <group>
+        <transform>
+          <rotate time="80" x="0" y="1" z="0"/>
+        </transform>
+        <group>
+          <transform>
+            <translate x="-24.749" y="0" z="-24.749"/>
+            <scale    x="3.3"     y="3.3" z="3.3"/>
+          </transform>
+          <models vbo="true">
+            <model file="sphere.3d"/>
+          </models>
+        </group>
+      </group>
+  
+      <!-- Urano: órbita de 100s -->
+      <group>
+        <transform>
+          <rotate time="100" x="0" y="1" z="0"/>
+        </transform>
+        <group>
+          <transform>
+            <translate x="0"  y="0"  z="-40.0"/>
+            <scale    x="0.765" y="0.765" z="0.765"/>
+          </transform>
+          <models vbo="true">
+            <model file="sphere.3d"/>
+          </models>
+        </group>
+      </group>
+  
+      <!-- Netuno: órbita de 120s -->
+      <group>
+        <transform>
+          <rotate time="120" x="0" y="1" z="0"/>
+        </transform>
+        <group>
+          <transform>
+            <translate x="31.82" y="0" z="-31.82"/>
+            <scale    x="0.735" y="0.735" z="0.735"/>
+          </transform>
+          <models vbo="true">
+            <model file="sphere.3d"/>
+          </models>
+        </group>
+      </group>
+  
+      <!-- Cometa: trajetória Catmull–Rom + Bézier  -->
+<group>
+    <transform>
+      <!-- trajetória em 20s, alinhado à tangente -->
+      <translate time="20" align="True">
+        <point x="40"  y="10" z="40"/>
+        <point x="30"  y="20" z="10"/>
+        <point x="-10" y="15" z="-20"/>
+        <point x="-40" y="5"  z="30"/>
+      </translate>
+      <!-- escala do cometa aumentada -->
+      <scale x="0.2" y="0.2" z="0.2"/>
+    </transform>
+  
+    <models vbo="true">
+      <!-- Aqui usamos o seu arquivo de patches como se fosse um model -->
+      <model file="bezier_10.3d" divU="10" divV="10" />
+    </models>
+  </group>
+  
+    </group>
+  </world>
+  
